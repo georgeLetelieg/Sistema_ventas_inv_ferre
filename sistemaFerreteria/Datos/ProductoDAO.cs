@@ -64,10 +64,10 @@ namespace SistemaFerreteria.Datos
         {
             string sql = @"UPDATE productos 
                    SET nombre = @nombre, 
-                       precio = @precio, 
+                       precio_neto = @precio, 
                        stock = @stock, 
                        marca = @marca, 
-                       garantia_meses = @garantia, 
+                       meses_garantia = @garantia, 
                        unidad_medida = @unidad, 
                        requiere_despacho = @despacho
                    WHERE codigo = @codigo";

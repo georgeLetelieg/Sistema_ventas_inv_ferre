@@ -60,6 +60,23 @@ namespace SistemaFerreteria.Presentacion
             // Nota: Si aún no creas el archivo FrmProductos.cs, comenta esta línea temporalmente para que compile.
             AbrirFormulario<FrmProductos>();
         }
+        private void itemVentas_Click(object sender, EventArgs e)
+        {
+            Form abierto = this.MdiChildren.FirstOrDefault(f => f is FrmVentas);
+            if (abierto != null)
+            {
+                abierto.Activate();
+                return;
+            }
+
+            FrmVentas frm = new FrmVentas(_usuarioActual) { MdiParent = this };
+            frm.Show();
+        }
+
+        private void itemHistorialVentas_Click(object sender, EventArgs e)
+        {
+            AbrirFormulario<FrmHistorialVentas>();
+        }
 
         // Métodos de organización visual de las ventanas internas (MDI)
         private void itemCascada_Click(object sender, EventArgs e)

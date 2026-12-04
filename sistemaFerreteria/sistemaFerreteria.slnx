@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="SistemaFerreteria.csproj" Id="451efd9d-788d-4c4e-b003-3bdce1408653" />
+  <Project Path="SistemaFerreteria.Tests/SistemaFerreteria.Tests.csproj" Id="28f7b4c8-bd4b-4994-a70d-4f00597c27dc" />
 </Solution>
